@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: If you use this software, please cite it using the metadata from this file.
+title: JOSH: Janelia Open Science Hardware
+authors:
+- family-names: Lay
+  given-names: Mary
+  affiliation: Janelia Research Campus, Howard Hughes Medical Institute
+  orcid: https://orcid.org/0009-0007-9485-9455
+abstract: Janelia Open Science Hardware
+repository-code: https://github.com/maryLLay/JOSH
+license: BSD-3-Clause
+keywords:
+- open hardware
+- hardware
+- technology
+- experimental technology
+- science
+- open science
