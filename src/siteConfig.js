@@ -1,7 +1,7 @@
 export const siteConfig = {
-  name: "Janelia Open Source Hardware",
+  name: "Janelia Open Science Hardware",
   shortName: "Janelia JOSH",
   acronymOnly: "JOSH",
-  tagline: "Open source hardware designed at Janelia Research Campus",
+  tagline: "Open science hardware designed at Janelia Research Campus",
   contactEmail: "laym@janelia.hhmi.org",
 };

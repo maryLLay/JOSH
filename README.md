@@ -1,8 +1,8 @@
-# Janelia Open Source Hardware (JOSH) website
+# Janelia Open Science Hardware (JOSH) website
 
 ## Overview
 
-- The source code for the Janelia Open Source Hardware (JOSH) website, a catalogue of open source hardware developed by teams at Janelia Research Campus.
+- The source code for the Janelia Open Science Hardware (JOSH) website, a catalogue of available hardware developed by teams at Janelia Research Campus.
 - Each project page links to where the design files are hosted (GitHub, Figshare or another site) and shows the file types, license, design tools and other tags, so visitors can check what they need before downloading.
 - Built with the static-site-generator [Astro](https://github.com/withastro/astro).
 
